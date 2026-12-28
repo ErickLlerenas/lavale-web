@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacidad" },
 };
 
-const updated = "22 de noviembre de 2026";
+const updated = "28 de diciembre de 2026";
 
 export default function Privacidad() {
   const contact = privacyEmail ? (
@@ -17,7 +17,10 @@ export default function Privacidad() {
       escríbenos a <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>
     </>
   ) : (
-    <>escríbenos desde «Escríbenos» en Ajustes de la app</>
+    <>
+      escríbenos desde «Escríbenos» en Ajustes de la app (si te contesta el
+      asistente, toca «Hablar con una persona»)
+    </>
   );
 
   return (
@@ -39,8 +42,10 @@ export default function Privacidad() {
             Los pedidos, nombres, teléfonos y domicilios de tus clientes,
             servicios, cobros, gastos y cortes se guardan en tu dispositivo.
             No salen de ahí, a menos que tú enciendas el respaldo en la nube
-            o «Varios celulares» (ver el punto 2). Los archivos PDF que
-            exportas quedan donde tú decidas guardarlos o compartirlos.
+            o «Varios celulares». Si usas el asistente de «Escríbenos», de tu
+            registro salen solo tus servicios con sus precios. Todo está
+            explicado en el punto 2. Los archivos PDF que exportas quedan donde
+            tú decidas guardarlos o compartirlos.
           </p>
           <p>
             Cuando mandas un ticket o un aviso por WhatsApp, la app solo abre
@@ -85,10 +90,27 @@ export default function Privacidad() {
               borra la siguiente vez que abre la app con internet.
             </li>
             <li>
-              <strong>Chat de soporte.</strong> Si nos escribes desde la app, el
-              chat lo procesa Crisp (crisp.chat). Se envía lo que escribas, el
-              nombre de tu negocio y datos técnicos del equipo para poder
-              contestarte.
+              <strong>Asistente con inteligencia artificial.</strong> Si tu
+              versión de la app lo tiene, él te contesta primero en
+              «Escríbenos». Para hacerlo recibe lo que escribas, tus servicios
+              con sus precios, los datos de tu ticket (nombre, teléfono,
+              domicilio y aviso de tu negocio) y la versión de la app. Pasa por
+              nuestros servidores y lo procesa Google con Gemini, su
+              inteligencia artificial. No le mandamos tus clientes, pedidos ni
+              cobros; te pedimos no escribir ahí datos de tus clientes. Nosotros
+              no guardamos la plática. Google la conserva un tiempo limitado
+              para detectar abusos y no la usa para mejorar sus productos. Para
+              poner un tope de mensajes al día, los contamos con un
+              identificador al azar y una clave que sale de tu conexión a
+              internet; esa cuenta se borra en poco más
+              de una semana.
+            </li>
+            <li>
+              <strong>Hablar con una persona.</strong> Si nos escribes a
+              nosotros desde la app, el chat lo procesa Crisp (crisp.chat). Se
+              envía lo que escribas, el nombre de tu negocio, datos técnicos del
+              equipo y, si ya le habías contado tu duda al asistente, un resumen
+              de ella, para poder contestarte.
             </li>
             <li>
               <strong>Compras.</strong> Los pagos los procesan Google Play o App
@@ -119,8 +141,9 @@ export default function Privacidad() {
           <h2>4. Con quién compartimos datos</h2>
           <p>
             No vendemos ni rentamos datos. Solo los manejan los proveedores que
-            hacen funcionar el servicio: Google (Play y Grupos), Apple, RevenueCat,
-            Meta, Crisp, Supabase y Vercel, cada uno para lo descrito arriba.
+            hacen funcionar el servicio: Google (Play, Grupos y Gemini), Apple,
+            RevenueCat, Meta, Crisp, Supabase y Vercel, cada uno para lo
+            descrito arriba.
           </p>
 
           <h2>5. Tus derechos</h2>
@@ -142,9 +165,10 @@ export default function Privacidad() {
           </p>
           <p>
             Para borrar tu respaldo en la nube, escríbenos desde «Escríbenos»
-            en Ajustes de la app con el mensaje «Borrar mi respaldo»: así
-            sabemos de qué lavandería es, porque no tenemos tu correo ni tu
-            nombre. Lo borramos en un máximo de 20 días hábiles.
+            en Ajustes de la app con el mensaje «Borrar mi respaldo» (si te
+            contesta el asistente, toca «Hablar con una persona»): así sabemos
+            de qué lavandería es, porque no tenemos tu correo ni tu nombre. Lo
+            borramos en un máximo de 20 días hábiles.
           </p>
           <p>
             Desinstalar Lávale o borrar los datos de la app elimina el registro
